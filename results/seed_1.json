@@ -1,0 +1,264 @@
+{
+  "seed": 1,
+  "estimation": {
+    "elasticity_naive": {
+      "mae": 4.485862984285371,
+      "bias": 4.485862984285371
+    },
+    "elasticity_ignore_censoring": {
+      "mae": 0.14881701170649342,
+      "bias": 0.09888178806357781
+    },
+    "elasticity": {
+      "mae": 0.0986984303461811,
+      "bias": -0.006087675397519203
+    },
+    "elasticity_shrunk": {
+      "mae": 0.09419486676530325,
+      "bias": -0.011630474464778934
+    },
+    "offsets_naive": {
+      "size_share_mae": 0.011075677054600911
+    },
+    "offsets": {
+      "size_share_mae": 0.003253297730372405
+    },
+    "season_curve_max_abs_error": 0.01452648424053149,
+    "forecast_log_sd": 0.41790747679173396
+  },
+  "pack_choices": {
+    "large_11222+standard_12221": 93,
+    "core_02321+standard_12221": 7
+  },
+  "policies": {
+    "1_current_practice": {
+      "margin": 2575633.4897999996,
+      "revenue": 8383817.241,
+      "cost": 6262468.847999999,
+      "salvage": 454285.09679999994,
+      "units_bought": 220256,
+      "units_sold": 161170,
+      "sell_through": 0.731739430480895,
+      "leftover_units": 59086,
+      "avg_discount_on_units_sold": 0.17245206924365586
+    },
+    "2_newsvendor_buy": {
+      "margin": 2995050.9756,
+      "revenue": 7439804.681999999,
+      "cost": 4645893.024,
+      "salvage": 201139.3176,
+      "units_bought": 163328,
+      "units_sold": 137426,
+      "sell_through": 0.8414111481191222,
+      "leftover_units": 25902,
+      "avg_discount_on_units_sold": 0.13966934932254457
+    },
+    "3_plus_pack_allocation": {
+      "margin": 3000044.8588,
+      "revenue": 7445819.59,
+      "cost": 4645893.024,
+      "salvage": 200118.29279999997,
+      "units_bought": 163328,
+      "units_sold": 137572,
+      "sell_through": 0.8423050548589341,
+      "leftover_units": 25756,
+      "avg_discount_on_units_sold": 0.13978861977728033
+    },
+    "4_plus_markdown_opt": {
+      "margin": 3085543.5398,
+      "revenue": 7542337.613,
+      "cost": 4645893.024,
+      "salvage": 189098.95079999996,
+      "units_bought": 163328,
+      "units_sold": 140787,
+      "sell_through": 0.8619893710815048,
+      "leftover_units": 22541,
+      "avg_discount_on_units_sold": 0.14808398502702663
+    },
+    "markdown_only_on_current": {
+      "margin": 2727769.566599999,
+      "revenue": 8667699.897,
+      "cost": 6262468.847999999,
+      "salvage": 322538.5175999999,
+      "units_bought": 220256,
+      "units_sold": 181354,
+      "sell_through": 0.8233782507627488,
+      "leftover_units": 38902,
+      "avg_discount_on_units_sold": 0.238449110579309
+    },
+    "4_no_inseason_reforecast": {
+      "margin": 3079700.3851999994,
+      "revenue": 7522772.666000001,
+      "cost": 4645893.024,
+      "salvage": 202820.74319999997,
+      "units_bought": 163328,
+      "units_sold": 138614,
+      "sell_through": 0.848684855015674,
+      "leftover_units": 24714,
+      "avg_discount_on_units_sold": 0.13693133449723688
+    },
+    "4_ignore_censoring_elast": {
+      "margin": 3073037.5239999997,
+      "revenue": 7530231.639999999,
+      "cost": 4645893.024,
+      "salvage": 188698.90799999997,
+      "units_bought": 163328,
+      "units_sold": 140418,
+      "sell_through": 0.8597301136363636,
+      "leftover_units": 22910,
+      "avg_discount_on_units_sold": 0.147288809127035
+    },
+    "4_naive_elasticity": {
+      "margin": 2991231.5575999995,
+      "revenue": 7270704.29,
+      "cost": 4645893.024,
+      "salvage": 366420.2916,
+      "units_bought": 163328,
+      "units_sold": 115571,
+      "sell_through": 0.7076006563479624,
+      "leftover_units": 47757,
+      "avg_discount_on_units_sold": 0.0
+    },
+    "4_oracle_markdown": {
+      "margin": 3076697.8674,
+      "revenue": 7548858.789,
+      "cost": 4645893.024,
+      "salvage": 173732.1024,
+      "units_bought": 163328,
+      "units_sold": 142080,
+      "sell_through": 0.8699059561128527,
+      "leftover_units": 21248,
+      "avg_discount_on_units_sold": 0.15525689752252253
+    }
+  },
+  "markdown_by_sensitivity": [
+    {
+      "tercile": "least price-sensitive",
+      "first_markdown_week": 6.647058823529412,
+      "margin_gain": 34804.92420000006
+    },
+    {
+      "tercile": "middle",
+      "first_markdown_week": 7.0,
+      "margin_gain": -12366.561599999875
+    },
+    {
+      "tercile": "most price-sensitive",
+      "first_markdown_week": 12.529411764705882,
+      "margin_gain": 63060.3183999997
+    }
+  ],
+  "pilots": [
+    {
+      "true_effect_per_store": 2241.43161333333,
+      "diff_in_means": -31399.650440000027,
+      "se": 15300.277535971873,
+      "cuped": 3298.7200145834067,
+      "se_cuped": 1262.4155255325222,
+      "covers": false,
+      "covers_cuped": true,
+      "significant": true,
+      "significant_cuped": true
+    },
+    {
+      "true_effect_per_store": 2837.190746666657,
+      "diff_in_means": -11318.510986666646,
+      "se": 16484.442710411226,
+      "cuped": 3405.5518787896726,
+      "se_cuped": 1226.9371538017347,
+      "covers": true,
+      "covers_cuped": true,
+      "significant": false,
+      "significant_cuped": true
+    },
+    {
+      "true_effect_per_store": 2068.9863866666537,
+      "diff_in_means": -20641.55009333328,
+      "se": 16058.008605307135,
+      "cuped": 3361.982407397096,
+      "se_cuped": 1337.3315419166327,
+      "covers": true,
+      "covers_cuped": true,
+      "significant": false,
+      "significant_cuped": true
+    },
+    {
+      "true_effect_per_store": 3039.8017733332663,
+      "diff_in_means": 10892.457213333328,
+      "se": 16762.992829165785,
+      "cuped": 1324.2125879614032,
+      "se_cuped": 1238.2205180960032,
+      "covers": true,
+      "covers_cuped": true,
+      "significant": false,
+      "significant_cuped": false
+    },
+    {
+      "true_effect_per_store": 2916.9352399999566,
+      "diff_in_means": 10955.920920000019,
+      "se": 16817.635473599814,
+      "cuped": 986.5026215844846,
+      "se_cuped": 1186.7854076554775,
+      "covers": true,
+      "covers_cuped": true,
+      "significant": false,
+      "significant_cuped": false
+    },
+    {
+      "true_effect_per_store": 2712.8772000000035,
+      "diff_in_means": 9853.959279999966,
+      "se": 16592.34136643742,
+      "cuped": 2193.7057410086127,
+      "se_cuped": 1382.6023144144615,
+      "covers": true,
+      "covers_cuped": true,
+      "significant": false,
+      "significant_cuped": false
+    },
+    {
+      "true_effect_per_store": 2954.5429199999908,
+      "diff_in_means": -6373.7260133333475,
+      "se": 16613.331700042578,
+      "cuped": 3230.931687268123,
+      "se_cuped": 1140.1093509503737,
+      "covers": true,
+      "covers_cuped": true,
+      "significant": false,
+      "significant_cuped": true
+    },
+    {
+      "true_effect_per_store": 2207.8867066666376,
+      "diff_in_means": -19729.53926666669,
+      "se": 16042.224792705418,
+      "cuped": 588.2272903325065,
+      "se_cuped": 1241.8785403590884,
+      "covers": true,
+      "covers_cuped": true,
+      "significant": false,
+      "significant_cuped": false
+    },
+    {
+      "true_effect_per_store": 3609.0446533332947,
+      "diff_in_means": 44890.47145333327,
+      "se": 14941.72667521865,
+      "cuped": 3275.077995959233,
+      "se_cuped": 1325.3634038487132,
+      "covers": false,
+      "covers_cuped": true,
+      "significant": true,
+      "significant_cuped": true
+    },
+    {
+      "true_effect_per_store": 2355.4149599999887,
+      "diff_in_means": -29390.482666666692,
+      "se": 15484.020837588776,
+      "cuped": 1608.9518924083677,
+      "se_cuped": 1197.6405864466221,
+      "covers": false,
+      "covers_cuped": true,
+      "significant": false,
+      "significant_cuped": false
+    }
+  ],
+  "seconds": 175.41500663757324
+}
